@@ -212,7 +212,8 @@ Traceback (most recent call last):
     raise HTTPError(http_error_msg, response=self)
 requests.exceptions.HTTPError: 422 Client Error: Unprocessable Entity for url: https://eu-s-beta.jina.ai/
 2026-10-12 15:01:30.951 | INFO     | uvicorn.protocols.http.httptools_impl:send:485 - 10.10.10.10:0 - "GET /ws/socket.io/?EIO=4&transport=polling&t=dr4tsfyo&sid=rN4DYNhaeZX_FTSmAAHj HTTP/1.1" 200
-2026-10-12 15:01:31.061 | INFO     | uvicorn.protocols.http.httptools_impl:send:485 - 10.10.10.10:0 - "POST /ws/socket.io/?EIO=4&transport=polling&t=dro6p9if&sid=rN4DYNhaeZX_FTSmAAHj HTTP/1.1" 200```
+2026-10-12 15:01:31.061 | INFO     | uvicorn.protocols.http.httptools_impl:send:485 - 10.10.10.10:0 - "POST /ws/socket.io/?EIO=4&transport=polling&t=dro6p9if&sid=rN4DYNhaeZX_FTSmAAHj HTTP/1.1" 200
+```
 
 
 Settings:
